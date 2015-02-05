@@ -58,7 +58,7 @@ Public Services:
   * /{id}/image
 * /public/users
   * /{id}/avatar
-  * {id}
+  * /{id}
 
 Private Services: they require the service_key and auth_token (returned by /auth/login)
 * /members
@@ -66,12 +66,12 @@ Private Services: they require the service_key and auth_token (returned by /auth
   * /cancel
   * /club/{id}
   * /club/{id}/memberscount
-  * {id}
+  * /{id}
 * /clubs
   * /new
   * /all
   * /byinterests
-  * {id}
+  * /{id}
 * /comments
   * /new
   * /all
