@@ -68,7 +68,43 @@ Private Services: they require the service_key and auth_token (returned by /auth
   * /club/{id}/memberscount
   * {id}
 * /clubs
-  * 
+  * /new
+  * /all
+  * /byinterests
+  * {id}
+* /comments
+  * /new
+  * /all
+  * /club/{id}
+  * /item/{id}
+  * /{id}
+  * /{id}/remove
+* /interests
+  * /new
+  * /all
+* /items
+  * /new
+  * /all
+  * /club/{id}
+  * /user/{id}
+  * /{id}
+  * /{id}/remove
+  * /{id}/image/upload
+  * /{id}/image
+* /matchings
+  * /item/{id}
+  * /{id}
+* /users
+  * /{id}/avatar/upload
+  * /{id}/avatar
+  * /{id}/avatar/remove
+  * /{id}/exist
+  * /{id}
+  * /new
+  * /{id}/update
+  * /{id}/interests
+  * /{id}/interests/update
+
 
 
   
