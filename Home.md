@@ -16,35 +16,32 @@ Example for registering a new user:
 * Headers: 
   - Content-Type: application/x-www-form-urlencoded
 * Form Parameters:     
-  - email (needs to be a well formatted email)
-  - password (needs to be greater than 6 characters
+  - email: (needs to be a well formatted email) example: myemail@mail.com
+  - password: (needs to be greater than 6 characters) example: mypassword
 * Expected Response: 200
-* If you don't send the correct parameters you will get a 400 (Bad Request) response with the content saying which fields are invalid and why:
-    [PARAMETER]
-    [registerUser.arg0]
-    [may not be empty]
-    []
+* Error Messages: If you don't send the correct parameters you will get a 400 (Bad Request) response with the content saying which fields are invalid and why:
+    [PARAMETER] [registerUser.arg0] [may not be empty][]
+    [PARAMETER] [registerUser.arg0] [may not be null] []
+    [PARAMETER] [registerUser.arg1] [may not be empty] []
+    [PARAMETER] [registerUser.arg1] [may not be null] []
 
-    [PARAMETER]
-    [registerUser.arg0]
-    [may not be null]
-    []
+Example for User Login
+* URL: /rest/auth/login
+* Method: POST
+* Headers: 
+  - Content-Type: application/x-www-form-urlencoded
+  - service_key: webkey:<email> example: webkey:myemail@mail.com
+* Form Parameters:     
+  - email (used for registration)
+  - password 
+* Response 200 with content
+{
+  "firstLogin" : true,
+  "email" : "myemail@mail.com",
+  "auth_token" : "27c2b320-53bc-485a-afca-3aed9b3a5ebd",
+  "user_id" : 3,
+  "service_key" : "webkey:myemail@mail.com"
+}
 
-    [PARAMETER]
-    [registerUser.arg1]
-    [may not be empty]
-    []
 
-    [PARAMETER]
-    [registerUser.arg1]
-    [may not be null]
-    []
-
-
-
-
-
-* users/
-* items/
-* clubs/
   
