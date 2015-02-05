@@ -43,5 +43,32 @@ Example for User Login
   "service_key" : "webkey:myemail@mail.com"
 }
 
+The following services are currently available in the application divided into public and private services: (if it doesn't include the public/ bit in the URL is private)
+
+Public Services: 
+* /public/clubs
+  * /all
+  * /{id}
+* /public/interests
+  * /all
+* /public/items
+  * /all
+  * /club/{id}
+  * /{id}
+  * /{id}/image
+* /public/users
+  * /{id}/avatar
+  * {id}
+
+Private Services: they require the service_key and auth_token (returned by /auth/login)
+* /members
+  * /join
+  * /cancel
+  * /club/{id}
+  * /club/{id}/memberscount
+  * {id}
+* /clubs
+  * 
+
 
   
