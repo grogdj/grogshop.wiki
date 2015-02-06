@@ -47,7 +47,7 @@ The following services are currently available in the application divided into p
 
 Public Services: 
 * /public/clubs
-  * /all
+  * /all (example for getting all the clubs using GET: http://grog-restprovider.rhcloud.com/grogshop-server/rest/public/clubs/all)
   * /{id}
 * /public/interests
   * /all
